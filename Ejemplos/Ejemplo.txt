@@ -1,0 +1,16 @@
+
+
+programa ejemplo
+    
+    binario multiple, num;  
+    octal numero = 23O;
+    hexa res;
+    Numero;
+    leer (num);
+    
+    multiple =10010B+1001B;
+    numero = numero + 123O*101O;
+    res = ADFX - B112EX; 
+    escribir(res);
+
+finprograma
